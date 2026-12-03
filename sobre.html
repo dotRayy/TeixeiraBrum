@@ -5,13 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre Mim - Bruna Teixeira - Teixeira Brum</title>
     
-    <!-- Ícone da Aba (Favicon) -->
     <link rel="icon" type="image/x-icon" href="img/logo2.png">
     
     <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <style>
-        /* Estilos específicos para a página Sobre Mim com Tema Escuro e Background Translúcido */
         body {
             background-color: #141215;
             color: #EFEDE7;
@@ -64,7 +62,6 @@
             border: 1px solid rgba(134, 100, 121, 0.35);
         }
 
-        /* Container do Slideshow da Bruna Teixeira */
         .about-image-wrapper {
             flex: 1;
             min-width: 280px;
@@ -155,7 +152,6 @@
             <img src="img/logo.png" alt="Teixeira Brum" class="logo">
         </a>
         
-        <!-- Botão Hamburger Animado -->
         <button class="menu-toggle" aria-label="Abrir Menu">
             <span class="bar"></span>
             <span class="bar"></span>
@@ -179,20 +175,17 @@
         </div>
     </header>
     
-    <!-- Wrapper com fundo escuro e imagem translúcida (img8.jpeg) -->
     <div class="about-page-wrapper">
         <div class="about-container">
             <h2 class="section-title-dark">Sobre Mim</h2>
             
             <div class="about-grid">
-                <!-- Slideshow com as 3 fotos da Bruna Teixeira -->
                 <div class="about-image-wrapper">
                     <img src="img/about_img1.jpg" alt="Bruna Teixeira 1" class="about-slide active">
                     <img src="img/about_img2.jpg" alt="Bruna Teixeira 2" class="about-slide">
                     <img src="img/about_img3.jpg" alt="Bruna Teixeira 3" class="about-slide">
                 </div>
                 
-                <!-- Conteúdo Biográfico de Bruna Teixeira Duarte -->
                 <div class="about-text-content">
                     <h3>Bruna Teixeira</h3>
                     
@@ -225,12 +218,10 @@
         </div>
     </div>
     
-    <!-- Botão Flutuante WhatsApp -->
     <a href="https://wa.me/5522997721849" class="whatsapp-float" target="_blank" title="Agende pelo WhatsApp">
         <img src="img/whatsapp.png" alt="WhatsApp" class="icon-float">
     </a>
 
-    <!-- Footer -->
     <footer>
         <div class="footer-content">
             <div class="footer-section contact-info">
@@ -266,7 +257,6 @@
 
     <script src="js/script.js"></script>
     <script>
-        // Script exclusivo para alternar as 3 fotos da Bruna Teixeira
         const aboutSlides = document.querySelectorAll('.about-slide');
         let aboutIndex = 0;
 
@@ -275,7 +265,7 @@
                 aboutSlides[aboutIndex].classList.remove('active');
                 aboutIndex = (aboutIndex + 1) % aboutSlides.length;
                 aboutSlides[aboutIndex].classList.add('active');
-            }, 4000); // Troca a imagem suavemente a cada 4 segundos
+            }, 4000);
         }
     </script>
 </body>
