@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serviços e Preços - Teixeira Brum</title>
+    
+    <!-- Ícone da Aba (Favicon) -->
+    <link rel="icon" type="image/x-icon" href="img/logo2.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Estilos específicos para a tabela de preços */
+        .price-table-container {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            overflow-x: auto;
+        }
+
+        .price-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 16px;
+        }
+
+        .price-table th {
+            background-color: #866479;
+            color: #EFEDE7;
+            padding: 15px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .price-table td {
+            padding: 14px 15px;
+            border-bottom: 1px solid #eee;
+            color: #555;
+        }
+
+        .price-table tr:nth-child(even) {
+            background-color: #fcfbfc;
+        }
+
+        .price-table tr:hover {
+            background-color: #f5f0f3;
+        }
+
+        .price-value {
+            font-weight: 700;
+            color: #866479;
+            text-align: right;
+            white-space: nowrap;
+        }
+
+        .price-table th:last-child,
+        .price-table td:last-child {
+            text-align: right;
+        }
+
+        .service-detail {
+            display: block;
+            font-size: 13px;
+            color: #888;
+            margin-top: 4px;
+            font-weight: 400;
+        }
+
+        .price-note {
+            font-size: 14px;
+            color: #777;
+            text-align: center;
+            margin-top: 20px;
+            font-style: italic;
+        }
+
+        @media (max-width: 600px) {
+            .price-table-container {
+                padding: 15px;
+            }
+            .price-table {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo.png" alt="Teixeira Brum" class="logo">
+        </a>
+        
+        <!-- Botão Hamburger Animado -->
+        <button class="menu-toggle" aria-label="Abrir Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        
+        <nav>
+            <a href="index.html">Salão</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="sobre.html">Sobre mim</a>
+            <a href="equipe.html">Equipe</a>
+        </nav>
+        
+        <div class="social-icon">
+            <a href="https://www.instagram.com/teixeirabrum_/" target="_blank">
+                <img src="img/instagram.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://wa.me/5522997721849" target="_blank">
+                <img src="img/whatsapp.png" alt="WhatsApp" class="icon">
+            </a>
+        </div>
+    </header>
+    
+    <div class="main-content">
+        <!-- Seção de Serviços e Tabela de Preços -->
+        <div class="service-highlights-container">
+            <h2 class="section-title">Nossos Serviços & Preços</h2>
+            <p style="text-align: center; color: #777; margin-bottom: 30px; font-size: 18px;">
+                Confira abaixo nossos procedimentos e valores iniciais para cada atendimento.
+            </p>
+            
+            <!-- Tabela de Valores -->
+            <div class="price-table-container">
+                <table class="price-table">
+                    <thead>
+                        <tr>
+                            <th>Serviço / Procedimento</th>
+                            <th>Investimento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Corte Feminino</td>
+                            <td class="price-value">A partir de R$ 160,00</td>
+                        </tr>
+                        <tr>
+                            <td>Corte Infantil</td>
+                            <td class="price-value">A partir de R$ 99,00</td>
+                        </tr>
+                        <tr>
+                            <td>Mechas</td>
+                            <td class="price-value">A partir de R$ 999,00</td>
+                        </tr>
+                        <tr>
+                            <td>Escova</td>
+                            <td class="price-value">A partir de R$ 99,00</td>
+                        </tr>
+                        <tr>
+                            <td>Escova e Babyliss</td>
+                            <td class="price-value">A partir de R$ 199,00</td>
+                        </tr>
+                        <tr>
+                            <td>Alisamento, Realinhamento & Redução de Frizz</td>
+                            <td class="price-value">A partir de R$ 399,00</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Mega Hair de Fita Adesiva
+                                <span class="service-detail">Cabelo Brasileiro e Brasileiro do Sul</span>
+                            </td>
+                            <td class="price-value">A partir de R$ 2.499,00</td>
+                        </tr>
+                        <tr>
+                            <td>Manutenção do Mega Hair</td>
+                            <td class="price-value">A partir de R$ 499,00</td>
+                        </tr>
+                        <tr>
+                            <td>
+                                Tratamentos
+                                <span class="service-detail">Wella, Kérastase, Joico, K.Pro, Truss e L'Oréal</span>
+                            </td>
+                            <td class="price-value">A partir de R$ 280,00</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p class="price-note">
+                    * Os valores acima são referenciais ("a partir de") e podem variar de acordo com o comprimento, volume e avaliação personalizada dos fios.
+                </p>
+                
+                <div style="text-align: center; margin-top: 30px;">
+                    <a href="https://wa.me/5522997721849" target="_blank" style="display: inline-block; background-color: #866479; color: #EFEDE7; padding: 14px 30px; border-radius: 4px; text-decoration: none; font-weight: 500; transition: background 0.3s; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                        Agendar Avaliação pelo WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5522997721849" class="whatsapp-float" target="_blank" title="Agende pelo WhatsApp">
+        <img src="img/whatsapp.png" alt="WhatsApp" class="icon-float">
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section contact-info">
+                <h4>Fale Conosco</h4>
+                <p>WhatsApp: (22) 99772-1849</p>
+                <p>Endereço: Rua Pastor Abelar Suzano de Siqueira, 356, Sala 1 - Presidente Costa e Silva, Itaperuna - RJ</p>
+            </div>
+            <div class="footer-section links">
+                <h4>Navegação</h4>
+                <a href="index.html">Salão</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="sobre.html">Sobre mim</a>
+                <a href="equipe.html">Equipe</a>
+            </div>
+            <div class="footer-section social-links">
+                <h4>Siga-nos</h4>
+                <div class="social-icons-footer">
+                    <a href="https://www.instagram.com/teixeirabrum_/" target="_blank">
+                        <img src="img/instagram.png" alt="Instagram" class="footer-icon">
+                    </a>
+                    <a href="https://wa.me/5522997721849" target="_blank">
+                        <img src="img/whatsapp.png" alt="WhatsApp" class="footer-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="developer-credit">
+                Desenvolvido por: <a href="https://wa.me/5521973464566" target="_blank">Rayan Duarte Borges</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

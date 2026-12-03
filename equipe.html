@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipe - Teixeira Brum</title>
+    
+    <!-- Ícone da Aba (Favicon) -->
+    <link rel="icon" type="image/x-icon" href="img/logo2.png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* Estilos específicos para a página de Equipe */
+        .team-container {
+            max-width: 1140px;
+            margin: 60px auto 70px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .team-intro {
+            color: #666;
+            font-size: 18px;
+            max-width: 720px;
+            margin: 0 auto 45px auto;
+            line-height: 1.6;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 28px;
+        }
+
+        .team-card {
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .team-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(134, 100, 121, 0.2);
+        }
+
+        .team-img-wrapper {
+            width: 100%;
+            aspect-ratio: 3 / 4; /* Proporção vertical ideal para retratos */
+            overflow: hidden;
+            position: relative;
+        }
+
+        .team-img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top; /* Garante que o corte nunca aconteça na parte de cima */
+            transition: transform 0.5s ease;
+        }
+
+        .team-card:hover .team-img-wrapper img {
+            transform: scale(1.06);
+        }
+
+        .team-info {
+            padding: 24px 20px;
+            text-align: left;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .team-info h3 {
+            color: #866479;
+            font-size: 23px;
+            margin: 0 0 6px 0;
+            font-weight: 500;
+        }
+
+        .team-specialty {
+            display: inline-block;
+            color: #9e738c;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 14px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #f0e6ec;
+            width: 100%;
+        }
+
+        .team-info p {
+            color: #666;
+            font-size: 15px;
+            line-height: 1.65;
+            margin: 0 0 18px 0;
+        }
+
+        .team-characteristic {
+            background-color: #faf6f8;
+            border-left: 3px solid #866479;
+            padding: 10px 12px;
+            border-radius: 0 6px 6px 0;
+            font-size: 14px;
+            color: #555;
+            line-height: 1.45;
+        }
+
+        .team-characteristic strong {
+            display: block;
+            color: #866479;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 3px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html">
+            <img src="img/logo.png" alt="Teixeira Brum" class="logo">
+        </a>
+        
+        <!-- Botão Hamburger Animado -->
+        <button class="menu-toggle" aria-label="Abrir Menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        
+        <nav>
+            <a href="index.html">Salão</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="sobre.html">Sobre mim</a>
+            <a href="equipe.html">Equipe</a>
+        </nav>
+        
+        <div class="social-icon">
+            <a href="https://www.instagram.com/teixeirabrum_/" target="_blank">
+                <img src="img/instagram.png" alt="Instagram" class="icon">
+            </a>
+            <a href="https://wa.me/5522997721849" target="_blank">
+                <img src="img/whatsapp.png" alt="WhatsApp" class="icon">
+            </a>
+        </div>
+    </header>
+    
+    <div class="main-content">
+        <!-- Seção Equipe -->
+        <div class="team-container">
+            <h2 class="section-title">Nossa Equipe</h2>
+            <p class="team-intro">
+                Conheça os profissionais que fazem o Teixeira Brum acontecer todos os dias, unindo técnica, organização e acolhimento em cada detalhe.
+            </p>
+            
+            <div class="team-grid">
+                
+                <!-- Profissional 1: Bruna -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="img/bruna.jpg" alt="Bruna Teixeira">
+                    </div>
+                    <div class="team-info">
+                        <div>
+                            <h3>Bruna</h3>
+                            <span class="team-specialty">Cabeleireira • Especialista em Cor</span>
+                            <p>Cabeleireira especialista em cor e correção de cor, com formações e estágios dentro e fora do Brasil. Também é responsável por todo o marketing do salão.</p>
+                        </div>
+                        <div class="team-characteristic">
+                            <strong>Característica principal</strong>
+                            A mente sonhadora que nunca para. ✨
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Profissional 2: Yago -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="img/yago.jpg" alt="Yago">
+                    </div>
+                    <div class="team-info">
+                        <div>
+                            <h3>Yago</h3>
+                            <span class="team-specialty">Administrador</span>
+                            <p>Administrador de todos os processos do salão, responsável pela parte financeira, contabilidade e controle de pedidos de estoque.</p>
+                        </div>
+                        <div class="team-characteristic">
+                            <strong>Característica principal</strong>
+                            Organização em todos os processos. ✨
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Profissional 3: Carina -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="img/carina.jpg" alt="Carina">
+                    </div>
+                    <div class="team-info">
+                        <div>
+                            <h3>Carina</h3>
+                            <span class="team-specialty">Auxiliar de Cabeleireira</span>
+                            <p>Auxiliar de cabeleireira, atua no suporte direto aos atendimentos para garantir agilidade, cuidado e bem-estar em cada etapa.</p>
+                        </div>
+                        <div class="team-characteristic">
+                            <strong>Característica principal</strong>
+                            Discreta e organizada. ✨
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Profissional 4: Fernanda -->
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="img/fernanda.jpg" alt="Fernanda">
+                    </div>
+                    <div class="team-info">
+                        <div>
+                            <h3>Fernanda</h3>
+                            <span class="team-specialty">Cabeleireira • Mega Hair</span>
+                            <p>Cabeleireira especialista em Mega Hair de fita adesiva, dedicada a entregar naturalidade, volume e acabamento impecável.</p>
+                        </div>
+                        <div class="team-characteristic">
+                            <strong>Característica principal</strong>
+                            Sempre sorrindo. ✨
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+    <!-- Botão Flutuante WhatsApp -->
+    <a href="https://wa.me/5522997721849" class="whatsapp-float" target="_blank" title="Agende pelo WhatsApp">
+        <img src="img/whatsapp.png" alt="WhatsApp" class="icon-float">
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section contact-info">
+                <h4>Fale Conosco</h4>
+                <p>WhatsApp: (22) 99772-1849</p>
+                <p>Endereço: Rua Pastor Abelar Suzano de Siqueira, 356, Sala 1 - Presidente Costa e Silva, Itaperuna - RJ</p>
+            </div>
+            <div class="footer-section links">
+                <h4>Navegação</h4>
+                <a href="index.html">Salão</a>
+                <a href="servicos.html">Serviços</a>
+                <a href="sobre.html">Sobre mim</a>
+                <a href="equipe.html">Equipe</a>
+            </div>
+            <div class="footer-section social-links">
+                <h4>Siga-nos</h4>
+                <div class="social-icons-footer">
+                    <a href="https://www.instagram.com/teixeirabrum_/" target="_blank">
+                        <img src="img/instagram.png" alt="Instagram" class="footer-icon">
+                    </a>
+                    <a href="https://wa.me/5522997721849" target="_blank">
+                        <img src="img/whatsapp.png" alt="WhatsApp" class="footer-icon">
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="developer-credit">
+                Desenvolvido por: <a href="https://wa.me/5521973464566" target="_blank">Rayan Duarte Borges</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
