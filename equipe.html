@@ -119,6 +119,56 @@
             letter-spacing: 0.5px;
             margin-bottom: 3px;
         }
+
+        /* Destaque da Foto Completa da Equipe */
+        .full-team-showcase {
+            max-width: 650px;
+            margin: 60px auto 0 auto;
+            background: #fff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(134, 100, 121, 0.15);
+            border-top: 4px solid #866479;
+        }
+
+        .full-team-caption {
+            padding: 28px 30px;
+            background-color: #faf6f8;
+            text-align: center;
+            border-bottom: 1px solid #f0e6ec;
+        }
+
+        .full-team-caption p {
+            color: #866479;
+            font-size: 20px;
+            font-weight: 500;
+            font-style: italic;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .full-team-img-wrapper {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .full-team-img-wrapper img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        @media (max-width: 600px) {
+            .full-team-showcase {
+                margin-top: 45px;
+            }
+            .full-team-caption {
+                padding: 22px 20px;
+            }
+            .full-team-caption p {
+                font-size: 17px;
+            }
+        }
     </style>
 </head>
 <body>
@@ -154,7 +204,7 @@
         <div class="team-container">
             <h2 class="section-title">Nossa Equipe</h2>
             <p class="team-intro">
-                Conheça os profissionais que fazem o Teixeira Brum acontecer todos os dias, unindo técnica, organização e acolhimento em cada detalhe.
+                Conheça os profissionais que fazem o Teixeira Brum acontecer todos os dias, quem somos e o que cada um faz dentro do nosso time.
             </p>
             
             <div class="team-grid">
@@ -195,23 +245,6 @@
                 
                 <div class="team-card">
                     <div class="team-img-wrapper">
-                        <img src="img/carina.jpg" alt="Carina">
-                    </div>
-                    <div class="team-info">
-                        <div>
-                            <h3>Carina</h3>
-                            <span class="team-specialty">Auxiliar de Cabeleireira</span>
-                            <p>Auxiliar de cabeleireira, atua no suporte direto aos atendimentos para garantir agilidade, cuidado e bem-estar em cada etapa.</p>
-                        </div>
-                        <div class="team-characteristic">
-                            <strong>Característica principal</strong>
-                            Discreta e organizada. ✨
-                        </div>
-                    </div>
-                </div>
-
-                <div class="team-card">
-                    <div class="team-img-wrapper">
                         <img src="img/fernanda.jpg" alt="Fernanda">
                     </div>
                     <div class="team-info">
@@ -227,7 +260,35 @@
                     </div>
                 </div>
 
+                <div class="team-card">
+                    <div class="team-img-wrapper">
+                        <img src="img/carine.jpg" alt="Carina">
+                    </div>
+                    <div class="team-info">
+                        <div>
+                            <h3>Carine</h3>
+                            <span class="team-specialty">Auxiliar de Cabeleireira</span>
+                            <p>Auxiliar de cabeleireira, atua no suporte direto aos atendimentos para garantir agilidade, cuidado e bem-estar em cada etapa.</p>
+                        </div>
+                        <div class="team-characteristic">
+                            <strong>Característica principal</strong>
+                            Discreta e organizada. ✨
+                        </div>
+                    </div>
+                </div>
+
             </div>
+
+            <!-- Foto Retrato do Time Completo com Texto Acima -->
+            <div class="full-team-showcase">
+                <div class="full-team-caption">
+                    <p>Juntos, nós fazemos um time incrível e pronto para atender e cuidar de você</p>
+                </div>
+                <div class="full-team-img-wrapper">
+                    <img src="img/team.jpg" alt="Equipe completa Teixeira Brum">
+                </div>
+            </div>
+
         </div>
     </div>
     
@@ -263,7 +324,7 @@
         </div>
         <div class="footer-bottom">
             <p class="developer-credit">
-                Desenvolvido por: <a href="https://wa.me/5521973464566" target="_blank">Rayan Duarte Borges</a>
+                Desenvolvido por: <a href="https://wa.me/5521973464566" target="_blank" rel="noopener noreferrer">Rayan Duarte Borges</a>
             </p>
         </div>
     </footer>
